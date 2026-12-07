@@ -17,7 +17,7 @@ I'm an AI & Software undergraduate at Gachon University. I'm interested in large
 
 ## Recent Highlights
 
-- **Best Poster Presentation Award** · APCMBE 2026 · Nov 2026
+- 🏆 **Best Poster Presentation Award** · APCMBE 2026 · Nov 2026
 - 🏆 **Outstanding Trainee, NAVER Cloud CEO Award** (우수교육생 · 네이버클라우드 대표이사상), NAVER Cloud Academy Generative AI Advanced Program, 2026
 - ☁️ **NAVER Cloud Platform Certified Professional AI (NCP-AI)**, 2026
 - 🏁 **Finalist**, 2025 AI Malpyeong Competition, National Institute of Korean Language
@@ -25,7 +25,7 @@ I'm an AI & Software undergraduate at Gachon University. I'm interested in large
 
 ## Experience
 
-- **Research Intern, [CONNECT-AI Research Center](https://connectaiyonsei.wixsite.com/connect-ai) — Yonsei University College of Medicine, Yonsei University Health System** · Jul 2026–Present  
+- **Research Intern, [CONNECT-AI Research Center](https://connectaiyonsei.wixsite.com/connect-ai) — Yonsei University College of Medicine** · Jul 2026–Present  
   On a government-funded project related to Korea's National Fire Agency, I study dialogue state tracking in 119 calls, linking dispatchers' questions to callers' answers to identify which symptoms they report or deny.
 
 - **NAVER Cloud Academy — Generative AI Advanced Program** · May-Jun 2026  
@@ -88,7 +88,6 @@ Built an end-to-end representation-learning pipeline for genomic mutations and c
 
 - **NAVER Cloud Platform Certified Professional AI (NCP-AI)** · 2026
 - **TOPCIT Level 3** · Nov 2025
-- **NAVER Cloud CEO Award — Outstanding Trainee** · 2026
 
 ---
 
