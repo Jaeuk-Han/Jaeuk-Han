@@ -1,4 +1,4 @@
-![Jaeuk Han | Large Language Models](https://capsule-render.vercel.app/api?type=cylinder&height=225&color=timeAuto&text=Hi,%20I'm%20Jaeuk%20Han&animation=fadeIn&desc=Large%20Language%20Models&descAlignY=71&descSize=35&fontAlignY=45)
+![Jaeuk Han | NLP, AI Enthusiast](https://capsule-render.vercel.app/api?type=cylinder&height=225&color=timeAuto&text=Hi,%20I'm%20Jaeuk%20Han&animation=fadeIn&desc=NLP,%20AI%20Enthusiast&descAlignY=71&descSize=35&fontAlignY=45)
 
 <p align="center">
   AI & Software @ Gachon University · Korean NLP · Information Retrieval · Human-AI Interaction
