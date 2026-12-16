@@ -110,5 +110,5 @@ Structured **3,500+ recipes from 132 historical texts (886-1947)** and developed
 ---
 
 <p align="center">
-  I welcome research collaborations on LLMs, NLP, information retrieval, reliable AI, and human-centered AI systems.
+  I welcome research collaborations on LLMs, medical NLP, and retrieval-augmented generation, and I'm always glad to talk about generative AI for games.
 </p>
