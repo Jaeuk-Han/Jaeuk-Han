@@ -13,7 +13,7 @@
 
 ## About Me
 
-I'm an AI & Software undergraduate at Gachon University. I'm interested in large language models (LLMs), especially their applications in medicine.
+I'm an AI & Software undergraduate at Gachon University. I'm interested in large language models (LLMs), especially their applications in medicine. Outside research, I enjoy building game features with generative AI.
 
 ## Recent Highlights
 
@@ -40,7 +40,7 @@ I'm an AI & Software undergraduate at Gachon University. I'm interested in large
 
 ## Selected Work
 
-My projects span Korean NLP, information retrieval, LLM fine-tuning, and decision support, with applications in cultural heritage, legislative analysis, and emergency medicine.
+My projects span Korean NLP, information retrieval, LLM fine-tuning, and decision support, with applications in legislative analysis and emergency medicine.
 
 ### [VITAL](https://github.com/Jaeuk-Han/2025-ermct-project)
 
@@ -50,21 +50,19 @@ My projects span Korean NLP, information retrieval, LLM fine-tuning, and decisio
 
 Built a Korean grammar QA system combining a **dual-encoder retriever**, hard-negative training, cross-encoder reranking, and **GRPO-based generation**. Qualified for the final round of the 2025 AI Malpyeong Competition.
 
-### [Korean Traditional Liquor RAG](https://github.com/Jaeuk-Han/korean-traditional-liquor-dataset)
-
-Structured **3,500+ recipes from 132 historical texts (886-1947)** and developed an evidence-grounded QA pipeline using BM25, dense retrieval, MMR, and cross-encoder reranking.
-
 ### [Mutation-sensitive DNA Embeddings](https://github.com/Jaeuk-Han/glm-mutation-embeddings)
 
 Built an end-to-end representation-learning pipeline for genomic mutations and conducted systematic ablations across backbones, pooling strategies, and projection heads. Ranked in the **top 7% as a solo participant** in the 2nd Medical AI Competition.
 
 ## Side Projects
 
-Outside research, I enjoy building game features with generative AI.
-
 ### MIXTERIN
 
 Built a working prototype that lets players of ENSAPIA's avatar game Livly Island blend two fruits into one-of-a-kind decorations for their pet. **Generative AI draws the pieces and suggests placement, while code handles compositing and editing**, so each decoration can be swapped or undone on its own. Won the **Excellence Award** as a solo entry in the ENSAPIA AI Hackathon.
+
+### [Korean Traditional Liquor RAG](https://github.com/Jaeuk-Han/korean-traditional-liquor-dataset)
+
+Structured **3,500+ recipes from 132 historical texts (886-1947)** and developed an evidence-grounded QA pipeline using BM25, dense retrieval, MMR, and cross-encoder reranking.
 
 ## What I Use
 
