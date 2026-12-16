@@ -17,6 +17,7 @@ I'm an AI & Software undergraduate at Gachon University. I'm interested in large
 
 ## Recent Highlights
 
+- 🏆 **Excellence Award** · ENSAPIA AI Hackathon (Gachon University Enterprise AI Challenge) · Dec 2026
 - 🏆 **Best Poster Presentation Award** · APCMBE 2026 · Nov 2026
 - 🏆 **Outstanding Trainee, NAVER Cloud CEO Award**, NAVER Cloud Academy Generative AI Advanced Program, 2026
 - ☁️ **NAVER Cloud Platform Certified Professional AI (NCP-AI)**, 2026
