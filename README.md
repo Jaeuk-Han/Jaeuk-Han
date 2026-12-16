@@ -58,6 +58,14 @@ Structured **3,500+ recipes from 132 historical texts (886-1947)** and developed
 
 Built an end-to-end representation-learning pipeline for genomic mutations and conducted systematic ablations across backbones, pooling strategies, and projection heads. Ranked in the **top 7% as a solo participant** in the 2nd Medical AI Competition.
 
+## Side Projects
+
+Outside research, I enjoy building game features with generative AI.
+
+### MIXTERIN
+
+Built a working prototype that lets players of ENSAPIA's avatar game Livly Island blend two fruits into one-of-a-kind decorations for their pet. **Generative AI draws the pieces and suggests placement, while code handles compositing and editing**, so each decoration can be swapped or undone on its own. Won the **Excellence Award** as a solo entry in the ENSAPIA AI Hackathon.
+
 ## What I Use
 
 <!-- Languages -->
@@ -65,6 +73,7 @@ Built an end-to-end representation-learning pipeline for genomic mutations and c
   <b>Languages</b><br><br>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
 </p>
 
 <!-- Frameworks & Libraries -->
@@ -83,6 +92,16 @@ Built an end-to-end representation-learning pipeline for genomic mutations and c
   <a href="https://jupyter.org/"><img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/></a>
   <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/></a>
   <a href="https://python-poetry.org/"><img src="https://img.shields.io/badge/Poetry-60A5FA?style=for-the-badge&logo=poetry&logoColor=white"/></a>
+  <a href="https://unity.com/"><img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white"/></a>
+</p>
+
+<!-- AI Agents -->
+<p align="center">
+  <b>AI Agents</b><br><br>
+  <a href="https://claude.com/claude-code"><img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white"/></a>
+  <a href="https://openai.com/codex/"><img src="https://img.shields.io/badge/Codex-412991?style=for-the-badge"/></a>
+  <a href="https://gemini.google.com/"><img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/></a>
+  <a href="https://antigravity.google/"><img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white"/></a>
 </p>
 
 ## Certifications & Recognition
